@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "System Launch Success",
+    "date": "2025-05-01",
+    "category": "Update",
+    "content": "The shift scheduler system is now live!",
+    "likes": 0
+  },
+  {
+    "id": 2,
+    "title": "New Feature: Shift Request",
+    "date": "2025-05-03",
+    "category": "Feature",
+    "content": "Employees can now request shifts directly from their dashboard.",
+    "likes": 0
+  },
+  {
+    "id": 3,
+    "title": "Reminder: Mid-Year Reviews",
+    "date": "2025-05-05",
+    "category": "Reminder",
+    "content": "Managers should complete reviews by June 1st.",
+    "likes": 0
+  },
+  {
+    "id": 4,
+    "title": "System Launch Success",
+    "date": "2025-05-01",
+    "category": "Update",
+    "content": "The shift scheduler system is now live!",
+    "likes": 0
+  },
+  {
+    "id": 5,
+    "title": "New Feature: Shift Request",
+    "date": "2025-05-03",
+    "category": "Feature",
+    "content": "Employees can now request shifts directly from their dashboard.",
+    "likes": 0
+  },
+  {
+    "id": 6,
+    "title": "Reminder: Mid-Year Reviews",
+    "date": "2025-05-05",
+    "category": "Reminder",
+    "content": "Managers should complete reviews by June 1st.",
+    "likes": 0
+  },
+  {
+    "id": 7,
+    "title": "System Launch Success",
+    "date": "2025-05-01",
+    "category": "Update",
+    "content": "The shift scheduler system is now live!",
+    "likes": 0
+  },
+  {
+    "id": 8,
+    "title": "New Feature: Shift Request",
+    "date": "2025-05-03",
+    "category": "Feature",
+    "content": "Employees can now request shifts directly from their dashboard.",
+    "likes": 0
+  },
+  {
+    "id": 9,
+    "title": "Reminder: Mid-Year Reviews",
+    "date": "2025-05-05",
+    "category": "Reminder",
+    "content": "Managers should complete reviews by June 1st.",
+    "likes": 0
+  },
+  {
+    "id": 10,
+    "title": "System Launch Success",
+    "date": "2025-05-01",
+    "category": "Update",
+    "content": "The shift scheduler system is now live!",
+    "likes": 0
+  },
+  {
+    "id": 11,
+    "title": "New Feature: Shift Request",
+    "date": "2025-05-03",
+    "category": "Feature",
+    "content": "Employees can now request shifts directly from their dashboard.",
+    "likes": 0
+  },
+  {
+    "id": 12,
+    "title": "Reminder: Mid-Year Reviews",
+    "date": "2025-05-05",
+    "category": "Reminder",
+    "content": "Managers should complete reviews by June 1st.",
+    "likes": 0
+  }
+]
